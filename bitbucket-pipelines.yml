@@ -45,7 +45,7 @@ definitions:
     - step: &mergeToMaster
         name: Merge to master
         script:
-          - git clone git@bitbucket.org:vlaamseoverheid/magda.magdamock.community.git /tmp/repository
+          - git clone git@ssh.bitbucket.org:vlaamseoverheid/magda.magdamock.community.git /tmp/repository
           - cd /tmp/repository          
           - git switch -C master origin/master
           - git merge origin/develop -m "Release merge develop -> master"
@@ -53,7 +53,7 @@ definitions:
     - step: &githubMirror
         name: Mirror to GitHub
         script:
-          - git clone --bare git@bitbucket.org:vlaamseoverheid/magda.magdamock.community.git
+          - git clone --bare git@ssh.bitbucket.org:vlaamseoverheid/magda.magdamock.community.git
           - cd magda.magdamock.community.git
           - echo "$GITHUB_PUSH_KEY" | base64 -d > /tmp/github_push_key
           - chmod 600 /tmp/github_push_key
