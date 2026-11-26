@@ -1,0 +1,200 @@
+{
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/ld+json"
+    },
+    "jsonBody": {
+      "data": {
+        "beheerder": [
+          {
+            "type": {
+              "@id": "https://data.vlaanderen.be/id/concept/IT001/AdministratiefBeheerdertype/Gemeente"
+            },
+            "@type": "AdministratiefBeheerder",
+            "identificator": {
+              "@type": "Identificator",
+              "identificator": {
+                "@value": "21011"
+              }
+            },
+            "voorkeursnaam": {
+              "@value": "Koekelberg",
+              "@language": "nl"
+            }
+          }
+        ],
+        "geslacht": {
+          "@id": "https://data.vlaanderen.be/id/concept/IT000/Geslacht/2"
+        },
+        "modificatiedatum": {
+          "@value": "1996-03-03",
+          "@type": "Date"
+        },
+        "isHoofdVan": {
+          "@type": "Gezin"
+        },
+        "creatiedatum": {
+          "@value": "1980-11-20",
+          "@type": "Date"
+        },
+        "registratie": {
+          "@type": "Identificator",
+          "identificator": {
+            "@value": "87640527210"
+          }
+        },
+        "bron": {
+          "@type": "Organisatie",
+          "@id": "https://data.vlaanderen.be/id/organisatie/OVO027248"
+        },
+        "heeftGeboorte": {
+          "datum": {
+            "inXSDdatum": {
+              "@value": "1987-04-05",
+              "@type": "Date"
+            },
+            "@type": "Moment"
+          },
+          "@type": "Geboorte",
+          "plaats": {
+            "landcode": {
+              "@value": "BEL"
+            },
+            "plaatsnaam": {
+              "@value": "Koekelberg",
+              "@language": "nl"
+            },
+            "@type": "Plaats",
+            "@id": "https://data.vlaanderen.be/id/gemeente/21011"
+          }
+        },
+        "heeftBurgerlijkeStaat": {
+          "type": {
+            "@id": "https://data.vlaanderen.be/id/concept/IT120/BurgerlijkeStaattype/30"
+          },
+          "@type": "BurgerlijkeStaat"
+        },
+        "heeftPersoonsrelatie": [
+          {
+            "afstammingstype": {
+              "@id": "https://data.vlaanderen.be/id/concept/IT110/Afstammingstype/00"
+            },
+            "@type": "AfstammingOpgaandeLijn",
+            "datumVanAfstamming": {
+              "@value": "1987-04-05",
+              "@type": "Date"
+            },
+            "metPersoon": {
+              "geslacht": {
+                "@id": "https://data.vlaanderen.be/id/concept/IT000/Geslacht/1"
+              },
+              "achternaam": [
+                {
+                  "@value": "Vermassen"
+                }
+              ],
+              "@type": "Persoon",
+              "voornaam": [
+                {
+                  "@value": "Theo"
+                }
+              ]
+            }
+          },
+          {
+            "afstammingstype": {
+              "@id": "https://data.vlaanderen.be/id/concept/IT110/Afstammingstype/00"
+            },
+            "@type": "AfstammingOpgaandeLijn",
+            "datumVanAfstamming": {
+              "@value": "1987-04-05",
+              "@type": "Date"
+            },
+            "metPersoon": {
+              "geslacht": {
+                "@id": "https://data.vlaanderen.be/id/concept/IT000/Geslacht/2"
+              },
+              "achternaam": [
+                {
+                  "@value": "Poldermans"
+                }
+              ],
+              "@type": "Persoon",
+              "voornaam": [
+                {
+                  "@value": "Liesbeth"
+                }
+              ]
+            }
+          }
+        ],
+        "achternaam": [
+          {
+            "@value": "Vermassen"
+          }
+        ],
+        "@type": "GeregistreerdPersoon",
+        "voornaam": [
+          {
+            "@value": "Ludwig"
+          },
+          {
+            "@value": "Willem"
+          }
+        ],
+        "registratiedetail": {
+          "@type": "Registratie",
+          "dossierstatus": [
+            {
+              "@id": "https://data.vlaanderen.be/id/concept/IT001/Dossierstatus/99990"
+            }
+          ]
+        },
+        "heeftInwonerschap": [
+          {
+            "jurisdictie": {
+              "@type": "Jurisdictie",
+              "plaats": {
+                "landcode": {
+                  "@value": "BEL"
+                },
+                "@type": "Plaats",
+                "@id": "http://publications.europa.eu/resource/authority/country/BEL"
+              }
+            },
+            "heeftVerblijfplaats": [
+              {
+                "verblijfsadres": {
+                  "straatnaam": {
+                    "@value": "Segherslaan",
+                    "@language": "nl"
+                  },
+                  "land": {
+                    "@value": "BELGIE",
+                    "@language": "nl"
+                  },
+                  "huisnummer": {
+                    "@value": "101"
+                  },
+                  "postcode": {
+                    "@value": "1081"
+                  },
+                  "gemeentenaam": {
+                    "@value": "Koekelberg",
+                    "@language": "nl"
+                  },
+                  "@type": "Adresvoorstelling"
+                },
+                "@type": "Domicilie"
+              }
+            ],
+            "@type": "Inwonerschap"
+          }
+        ]
+      },
+      "@context": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/persoon/v0.4.0/context/persoon.jsonld",
+      "@type": "PersonEnvelope"
+    }
+  }
+}
