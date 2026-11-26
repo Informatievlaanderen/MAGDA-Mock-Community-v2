@@ -1,0 +1,15 @@
+{
+  "response": {
+    "status": 404,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "@type": "Problemdetail",
+      "type": "https://data.vlaanderen.be/id/concept/MAGDA/persoon/Uitzondering/30001",
+      "title": "Not Found",
+      "detail": "Geen gegevens gevonden voor de vraag",
+      "status": 404
+    }
+  }
+}
