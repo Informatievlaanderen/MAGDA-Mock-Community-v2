@@ -1,0 +1,16 @@
+{
+  "response": {
+    "status": 404,
+    "headers": {
+      "Content-Type": "application/problem+json"
+    },
+    "jsonBody": {
+      "@type": "Problemdetail",
+      "type": "https://data.vlaanderen.be/id/concept/MAGDA/Uitzondering/30001",
+      "title": "Not Found",
+      "status": 404,
+      "detail": "Geen gegevens gevonden voor de vraag.",
+      "instance": "urn:be.vlaanderen.magda:voertuigkenmerken:a233a2ee-5e45-4bff-8a29-ddd70c073c49"
+    }
+  }
+}

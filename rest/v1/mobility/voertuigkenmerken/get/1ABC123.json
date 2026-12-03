@@ -1,0 +1,63 @@
+{
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/ld+json"
+    },
+    "jsonBody": {
+      "@context": "https://implementatie.data.vlaanderen.be/doc/implementatiemodel/magda/wegenvignetregistratie/v0.1.0/context/wegenvignetregistratie.jsonld",
+      "@type": "WegenvignetRegistratieEnvelope",
+      "data": [
+        {
+          "@type": "Wegenvignetregistratie",
+          "registratieDatum": "2026-11-03",
+          "heeftVoertuigregistratie": {
+            "@type": "Registratie",
+            "nummerplaat": {
+              "@type": "Nummerplaat",
+              "registratienummer": {
+                "@type": "Identificator",
+                "identificator": "1ABC123"
+              }
+            },
+            "voertuig": {
+              "@type": "Voertuig",
+              "vin": {
+                "@type": "Identificator",
+                "identificator": "WVWZZZAUZLP551560"
+              },
+              "eersteRegistratieDatum": "2026-11-19",
+              "emissienorm": {
+                "@type": "Concept",
+                "@id": "https://data.vlaanderen.be/id/concept/Euronorm/euro6a",
+                "code": "euro6a",
+                "voorkeursnaam": "Euro 6a"
+              },
+              "voertuigMotor": [
+                {
+                  "@type": "MotorSpecificatie",
+                  "motorType": [
+                    {
+                      "@type": "Concept",
+                      "@id": "https://data.vlaanderen.be/id/concept/Motortype/verbrandingsmotor",
+                      "code": "verbrandingsmotor",
+                      "voorkeursnaam": "Verbrandingsmotor"
+                    }
+                  ],
+                  "brandstofType": [
+                    {
+                      "@type": "Concept",
+                      "@id": "https://data.vlaanderen.be/id/concept/Brandstoftype/10",
+                      "code": "10",
+                      "voorkeursnaam": "Benzine"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}
