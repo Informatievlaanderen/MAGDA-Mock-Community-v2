@@ -1,0 +1,41 @@
+{
+    "response": {
+        "status": 200,
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "jsonBody": {
+            "total": 2,
+            "offset": 0,
+            "limit": 100,
+            "count": 2,
+            "items": [
+              {
+                "orderItemId": "7d0f1b82-5c3e-7f94-a2b0-1e6d8c4a9b35",
+                "type": "NEW_ROADPASS",
+                "amount": 10000,
+                "licensePlate": {
+                  "value": "1XYZ789",
+                  "countryOfRegistration": "BE"
+                },
+                "euronorm": "EURO_4_OR_HIGHER",
+                "validFrom": "2026-11-16T00:00:00+01:00",
+                "validUntil": "2027-11-15T23:59:59+01:00",
+                "roadpassId": "3f6b1c4e-9f1a-7a2d-8f27-2c0f9a1c6b31",
+                "roadpassCode": "R7TN-4KXP-9M3Q"
+              },
+              {
+                "orderItemId": "5a7e2c90-1b3d-7f6a-8c2e-9d0b4f1a3e72",
+                "type": "REFUND",
+                "amount": -7500,
+                "licensePlate": {
+                  "value": "1ABC123",
+                  "countryOfRegistration": "BE"
+                },
+                "refundedRoadpassId": "4f1c2a90-7d3e-7b6a-9e2f-1a8c5d7b3e60",
+                "refundedRoadpassCode": "M4QT-8BHX-2KRQ"
+              }
+            ]
+          }
+    }
+}

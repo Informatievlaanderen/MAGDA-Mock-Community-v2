@@ -1,0 +1,17 @@
+{
+    "response": {
+        "status": 201,
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "jsonBody": {
+            "orderId": "9d4c3b2a-1f0e-7d8c-b7a6-5e4f3a2b1c0d",
+            "status": "OPEN",
+            "reference": "WV-A0003",
+            "itemCount": 1,
+            "totalAmount": 1,
+            "openedAt": "2026-11-03T08:55:00Z",
+            "expiresAt": "2026-11-04T08:55:00Z"
+        }
+    }
+}

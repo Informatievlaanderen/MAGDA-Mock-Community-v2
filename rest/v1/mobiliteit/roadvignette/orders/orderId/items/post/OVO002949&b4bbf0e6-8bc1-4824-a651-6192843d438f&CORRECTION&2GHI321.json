@@ -1,0 +1,30 @@
+{
+    "response": {
+        "status": 200,
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "orderItemId": "6c9e0a71-4b2d-7e83-91af-0d5e7c3b8a24",
+          "orderId": "2c4e6a8b-0d1f-7a3c-9e5b-7d9f1b3c5e7a",
+          "type": "CORRECTION",
+          "amount": -8100,
+          "licensePlate": {
+            "value": "2GHI321",
+            "countryOfRegistration": "BE"
+          },
+          "euronorm": "EURO_4_OR_HIGHER",
+          "providedEuronorm": "EURO_4_OR_HIGHER",
+          "euronormSource": "LOOKUP",
+          "validity": {
+            "startDate": "2026-11-02",
+            "duration": "ONE_MONTH"
+          },
+          "validFrom": "2026-11-02T00:00:00+01:00",
+          "validUntil": "2026-12-01T23:59:59+01:00",
+          "correctedRoadpassId": "4a7e2b90-1c3d-7e5f-8a6b-7c8d9e0f1a2b",
+          "correctedRoadpassCode": "K3MD-7RWF-2TBM",
+          "addedAt": "2026-11-02T10:16:00Z"
+        }
+    }
+}

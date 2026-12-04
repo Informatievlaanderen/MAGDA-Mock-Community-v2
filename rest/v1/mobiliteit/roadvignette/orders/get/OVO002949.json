@@ -1,0 +1,40 @@
+{
+    "response": {
+        "status": 200,
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "jsonBody": {
+            "total": 3,
+            "offset": 0,
+            "limit": 100,
+            "count": 3,
+            "items": [
+              {
+                "orderId": "7e1a3c5b-9d2f-7b6e-8a1c-3f5e7b9d1a2c",
+                "status": "EXPIRED",
+                "itemCount": 2,
+                "totalAmount": 20000,
+                "openedAt": "2026-11-02T11:00:00Z",
+                "expiresAt": "2026-11-03T11:00:00Z"
+              },
+              {
+                "orderId": "2c4e6a8b-0d1f-7a3c-9e5b-7d9f1b3c5e7a",
+                "status": "OPEN",
+                "itemCount": 1,
+                "totalAmount": -8100,
+                "openedAt": "2026-11-02T10:15:00Z",
+                "expiresAt": "2026-11-03T10:20:00Z"
+              },
+              {
+                "orderId": "5cd3f329-fe33-7705-8115-e22638eb0f4f",
+                "status": "SUBMITTED",
+                "itemCount": 4,
+                "totalAmount": 40000,
+                "openedAt": "2026-11-02T09:55:00Z",
+                "submittedAt": "2026-11-02T10:00:00Z"
+              }
+            ]
+          }
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "response": {
+        "status": 200,
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "jsonBody": {
+            "total": 1,
+            "offset": 0,
+            "limit": 100,
+            "count": 1,
+            "items": [
+              {
+                "orderItemId": "e1f2a3b4-c5d6-7e7f-8a9b-0c1d2e3f4a5b",
+                "type": "REFUND",
+                "amount": -7500,
+                "licensePlate": {
+                  "value": "1DEF456",
+                  "countryOfRegistration": "BE"
+                },
+                "refundedRoadpassId": "2b4d6f80-3a5c-7e1b-8d9f-0a2c4e6b8d1f",
+                "refundedRoadpassCode": "5DWN-3PGT-7XCM"
+              }
+            ]
+          }
+    }
+}
