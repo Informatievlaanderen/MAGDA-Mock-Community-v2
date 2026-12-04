@@ -1,0 +1,15 @@
+{
+  "response": {
+    "status": 404,
+    "headers": {
+      "Content-Type": "application/problem+json"
+    },
+    "jsonBody": {
+      "type": "https://api.belgiumroadpass.be/problems/partner-not-registered",
+      "title": "Partner not registered",
+      "status": 404,
+      "detail": "There is no partner for this partner code and open house type yet. Register it with POST /partners first.",
+      "instance": "https://api.example.invalid/problem-instances/0d1e63a3-b635-4d50-ba7f-34b7176defdf"
+    }
+  }
+}

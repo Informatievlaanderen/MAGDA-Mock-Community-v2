@@ -1,0 +1,20 @@
+{
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "partnerCode": "OVO002949",
+      "openHouseType": "OH1",
+      "partnerName": "Digitaal Vlaanderen",
+      "paymentMode": "POSTPAID",
+      "isBlocked": false,
+      "correctionAllowed": false,
+      "refundAllowed": true,
+      "forceEuronormAllowed": true,
+      "registeredAt": "2026-10-01T09:00:00Z",
+      "modifiedAt": "2026-10-01T09:00:00Z"
+    }
+  }
+}

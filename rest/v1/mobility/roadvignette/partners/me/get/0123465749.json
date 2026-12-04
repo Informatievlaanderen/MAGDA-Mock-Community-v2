@@ -1,0 +1,20 @@
+{
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "partnerCode": "0123465749",
+      "openHouseType": "OH3",
+      "partnerName": "Wegenvignet Online partner",
+      "paymentMode": "PREPAID",
+      "isBlocked": false,
+      "correctionAllowed": false,
+      "refundAllowed": true,
+      "forceEuronormAllowed": true,
+      "registeredAt": "2026-10-01T09:00:00Z",
+      "modifiedAt": "2026-10-01T09:00:00Z"
+    }
+  }
+}
