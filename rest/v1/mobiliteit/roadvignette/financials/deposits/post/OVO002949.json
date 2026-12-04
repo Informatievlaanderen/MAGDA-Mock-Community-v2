@@ -1,0 +1,22 @@
+{
+  "response": {
+    "status": 201,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "depositId": "e3a9c4b2-5f17-7d8e-a6c0-2b7f9d1e4a38",
+      "amount": 5000,
+      "status": "AWAITING_PAYMENT",
+      "source": "BANK_TRANSFER",
+      "paymentInstruction": {
+        "beneficiary": "Adyen N.V.",
+        "iban": "TESTTEST0123456789",
+        "bic": "TESTNL2A",
+        "paymentReference": "Q8D3LZ5W2MPK7TXC",
+        "amountToPay": 5000
+      },
+      "requestedAt": "2026-11-02T07:58:00Z"
+    }
+  }
+}
