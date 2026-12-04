@@ -1,0 +1,15 @@
+{
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "paymentMode": "PREPAID",
+      "balance": {
+        "available": 65000,
+        "retrievedAt": "2027-01-15T08:00:00Z"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "total": 1,
+      "offset": 0,
+      "limit": 10,
+      "count": 1,
+      "items": [
+        {
+          "depositId": "2d5e9f30-4b6c-7d7e-9f01-2b3c4d5e6f71",
+          "amount": 66666,
+          "status": "PAID",
+          "source": "SETTLEMENT_CREDIT",
+          "paymentInstruction": {
+            "beneficiary": "Adyen N.V.",
+            "iban": "NL13TEST0123456789",
+            "bic": "TESTNL2A",
+            "paymentReference": "H3N8VY6RJ2TC5WQE",
+            "amountToPay": 66666
+          },
+          "requestedAt": "2026-11-03T08:02:00Z",
+          "paidAt": "2026-11-03T08:02:31Z",
+          "paidVia": "ADYEN_NOTIFICATION"
+        }
+      ]
+    }
+  }
+}

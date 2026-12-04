@@ -1,0 +1,48 @@
+{
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "total": 2,
+      "offset": 0,
+      "limit": 100,
+      "count": 2,
+      "items": [
+        {
+          "depositId": "2d5e9f30-4b6c-7d7e-9f01-2b3c4d5e6f71",
+          "amount": 50000,
+          "status": "PAID",
+          "source": "BANK_TRANSFER",
+          "paymentInstruction": {
+            "beneficiary": "Adyen N.V.",
+            "iban": "NL13TEST0123456789",
+            "bic": "TESTNL2A",
+            "paymentReference": "H3N8VY6RJ2TC5WQE",
+            "amountToPay": 50000
+          },
+          "requestedAt": "2026-11-03T08:02:00Z",
+          "paidAt": "2026-11-03T08:02:31Z",
+          "paidVia": "ADYEN_NOTIFICATION"
+        },
+        {
+          "depositId": "e3a9c4b2-5f17-7d8e-a6c0-2b7f9d1e4a38",
+          "amount": 100000,
+          "status": "PAID",
+          "source": "BANK_TRANSFER",
+          "paymentInstruction": {
+            "beneficiary": "Adyen N.V.",
+            "iban": "TESTTEST0123456789",
+            "bic": "TESTNL2A",
+            "paymentReference": "Q8D3LZ5W2MPK7TXC",
+            "amountToPay": 100000
+          },
+          "requestedAt": "2026-11-02T07:58:00Z",
+          "paidAt": "2026-11-02T07:58:09Z",
+          "paidVia": "ADYEN_NOTIFICATION"
+        }
+      ]
+    }
+  }
+}
