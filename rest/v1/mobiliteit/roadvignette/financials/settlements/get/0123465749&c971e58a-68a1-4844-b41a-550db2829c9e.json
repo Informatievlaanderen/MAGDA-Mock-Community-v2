@@ -1,0 +1,29 @@
+{
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "settlementId": "c971e58a-68a1-4844-b41a-550db2829c9e",
+      "settlementNumber": "2026-000131",
+      "status": "AWAITING_PAYMENT",
+      "issuedAt": "2026-12-01T05:00:00Z",
+      "dueDate": "2026-12-31",
+      "orderCount": 2,
+      "itemCount": 8,
+      "purchaseAmount": 60000,
+      "refundAmount": -15000,
+      "totalAmount": 45000,
+      "creditApplied": 0,
+      "amountDue": 45000,
+      "paymentInstruction": {
+        "beneficiary": "Adyen N.V.",
+        "iban": "NL13TEST0123456789",
+        "bic": "TESTNL2A",
+        "paymentReference": "7K4M2QX9TB6RD1FA",
+        "amountToPay": 45000
+      }
+    }
+  }
+}

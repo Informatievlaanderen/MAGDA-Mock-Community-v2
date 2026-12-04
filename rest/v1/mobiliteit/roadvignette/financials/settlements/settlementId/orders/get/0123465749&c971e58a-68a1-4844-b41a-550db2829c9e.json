@@ -1,0 +1,24 @@
+{
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "total": 1,
+      "offset": 0,
+      "limit": 100,
+      "count": 1,
+      "items": [
+        {
+          "orderId": "0004b188-ef07-11f1-88d0-04cf4b22694c",
+          "status": "SUBMITTED",
+          "itemCount": 3,
+          "totalAmount": 67560,
+          "openedAt": "2026-11-05T08:00:00Z",
+          "submittedAt": "2026-11-05T08:40:00Z"
+        }
+      ]
+    }
+  }
+}

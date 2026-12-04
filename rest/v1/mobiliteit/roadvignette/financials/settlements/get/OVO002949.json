@@ -1,0 +1,46 @@
+{
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "total": 3,
+      "offset": 0,
+      "limit": 100,
+      "count": 3,
+      "items": [
+        {
+          "settlementId": "9e1f3a5b-7c2d-7e4f-8a6b-0c1d2e3f4a5b",
+          "settlementNumber": "2027-000037",
+          "status": "AWAITING_PAYMENT",
+          "issuedAt": "2027-02-01T05:00:00Z",
+          "dueDate": "2027-03-03",
+          "totalAmount": 40000,
+          "creditApplied": -15000,
+          "amountDue": 25000
+        },
+        {
+          "settlementId": "7c3d9e1f-2a4b-7c6d-8e0f-1a2b3c4d5e6f",
+          "settlementNumber": "2027-000004",
+          "status": "CREDITED",
+          "issuedAt": "2027-01-01T05:00:00Z",
+          "dueDate": "2027-01-31",
+          "totalAmount": -15000,
+          "creditApplied": 0,
+          "amountDue": 0
+        },
+        {
+          "settlementId": "0b6e4f7a-2c1d-7e8b-9a3f-5d7c1e2b4a60",
+          "settlementNumber": "2026-000131",
+          "status": "PAID",
+          "issuedAt": "2026-12-01T05:00:00Z",
+          "dueDate": "2026-12-31",
+          "totalAmount": 45000,
+          "creditApplied": 0,
+          "amountDue": 45000
+        }
+      ]
+    }
+  }
+}
