@@ -1,0 +1,27 @@
+{
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "roadpassId": "3f6b1c4e-9f1a-7a2d-8f27-2c0f9a1c6b31",
+      "roadpassCode": "T4QM-5ZTE-45ZL",
+      "status": "ACTIVE",
+      "orderId": "9b8a7c6d-5e4f-7321-9876-543210fedcba",
+      "orderItemId": "7d0f1b82-5c3e-7f94-a2b0-1e6d8c4a9b35",
+      "licensePlate": {
+        "value": "1XYZ789",
+        "countryOfRegistration": "BE"
+      },
+      "euronorm": "EURO_4_OR_HIGHER",
+      "validity": {
+        "startDate": "2026-12-13",
+        "duration": "TWO_MONTHS"
+      },
+      "validFrom": "2026-12-13T00:00:00+01:00",
+      "validUntil": "2027-02-12T23:59:59+01:00",
+      "latestStartDate": "2027-02-12"
+    }
+  }
+}

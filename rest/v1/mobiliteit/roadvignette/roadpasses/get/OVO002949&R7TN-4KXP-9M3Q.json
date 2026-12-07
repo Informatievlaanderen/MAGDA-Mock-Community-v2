@@ -1,0 +1,28 @@
+{
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "roadpassId": "4a7e2b90-1c3d-7e5f-8a6b-7c8d9e0f1a2b",
+      "roadpassCode": "R7TN-4KXP-9M3Q",
+      "status": "CORRECTED",
+      "orderId": "5cd3f329-fe33-7705-8115-e22638eb0f4f",
+      "orderItemId": "8f14e45f-ceea-767a-9f2c-3b1c2d4e5a60",
+      "licensePlate": {
+        "value": "2GHI321",
+        "countryOfRegistration": "BE"
+      },
+      "euronorm": "EURO_4_OR_HIGHER",
+      "validity": {
+        "startDate": "2026-11-02",
+        "duration": "ONE_YEAR"
+      },
+      "validFrom": "2026-11-02T00:00:00+01:00",
+      "validUntil": "2027-11-01T23:59:59+01:00",
+      "correctedByRoadpassCode": "8QW2-5HJD-3VNK",
+      "deactivatedAt": "2026-11-02T10:20:00Z"
+    }
+  }
+}

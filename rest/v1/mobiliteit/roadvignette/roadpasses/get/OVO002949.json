@@ -1,0 +1,30 @@
+{
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "total": 1,
+      "offset": 0,
+      "limit": 100,
+      "count": 1,
+      "items": [
+        {
+          "roadpassId": "4f1c2a90-7d3e-7b6a-9e2f-1a8c5d7b3e60",
+          "roadpassCode": "M4QT-8BHX-2KRQ",
+          "status": "DEACTIVATED",
+          "deactivationReason": "DEREGISTERED",
+          "orderItemId": "a9b8c7d6-e5f4-7a3b-8c2d-1e0f9a8b7c6d",
+          "licensePlate": {
+            "value": "1ABC123",
+            "countryOfRegistration": "BE"
+          },
+          "euronorm": "EURO_4_OR_HIGHER",
+          "validFrom": "2026-10-03T00:00:00+02:00",
+          "validUntil": "2027-10-02T23:59:59+02:00"
+        }
+      ]
+    }
+  }
+}
