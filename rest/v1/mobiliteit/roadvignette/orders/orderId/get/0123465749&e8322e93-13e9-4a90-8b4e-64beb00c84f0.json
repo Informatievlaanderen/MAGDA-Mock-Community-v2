@@ -1,0 +1,16 @@
+{
+    "response": {
+        "status": 200,
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "jsonBody": {
+            "orderId": "e8322e93-13e9-4a90-8b4e-64beb00c84f0",
+            "status": "EXPIRED",
+            "itemCount": 2,
+            "totalAmount": 20000,
+            "openedAt": "2026-11-02T11:00:00Z",
+            "expiresAt": "2026-11-03T11:00:00Z"
+        }
+    }
+}

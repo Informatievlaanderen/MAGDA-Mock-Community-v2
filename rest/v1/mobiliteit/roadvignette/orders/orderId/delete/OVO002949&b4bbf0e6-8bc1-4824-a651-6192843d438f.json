@@ -1,0 +1,15 @@
+{
+    "response": {
+        "status": 409,
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "type": "https://api.belgiumroadpass.be/problems/order-not-open",
+          "title": "Order is not open",
+          "status": 409,
+          "detail": "This order is SUBMITTED. Its roadpasses were processed and its total accounted for.",
+          "instance": "https://api.example.invalid/problem-instances/0d1e63a3-b635-4d50-ba7f-34b7176defdf"
+        }
+    }
+}

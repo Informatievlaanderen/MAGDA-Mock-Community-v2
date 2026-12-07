@@ -1,0 +1,30 @@
+{
+    "response": {
+        "status": 200,
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "jsonBody": {
+            "orderItemId": "7d0f1b82-5c3e-7f94-a2b0-1e6d8c4a9b35",
+            "orderId": "e8322e93-13e9-4a90-8b4e-64beb00c84f0",
+            "type": "NEW_ROADPASS",
+            "amount": 10000,
+            "licensePlate": {
+              "value": "1XYZ789",
+              "countryOfRegistration": "BE"
+            },
+            "euronorm": "EURO_4_OR_HIGHER",
+            "providedEuronorm": "EURO_4_OR_HIGHER",
+            "euronormSource": "LOOKUP",
+            "validity": {
+                "startDate": "2026-11-16",
+                "duration": "ONE_YEAR"
+            },
+            "validFrom": "2026-11-16T00:00:00+01:00",
+            "validUntil": "2027-11-15T23:59:59+01:00",
+            "roadpassId": "3f6b1c4e-9f1a-7a2d-8f27-2c0f9a1c6b31",
+            "roadpassCode": "R7TN-4KXP-9M3Q",
+            "addedAt": "2026-11-12T08:10:00Z"
+        }
+    }
+}
